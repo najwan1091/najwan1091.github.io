@@ -1,8 +1,15 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.najwan1091.trialspm",
-        "sha256_cert_fingerprints": ["E9:8B:C8:3E:33:C1:0A:48:BD:69:82:4B:07:D4:DD:4C:67:0B:45:94:9D:FC:5F:B6:9B:2D:91:35:CF:C6:13:30"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.najwan1091.trialspm",
+      "sha256_cert_fingerprints": [
+        "E9:8B:C8:3E:33:C1:0A:48:BD:69:82:4B:07:D4:DD:4C:67:0B:45:94:9D:FC:5F:B6:9B:2D:91:35:CF:C6:13:30"
+      ],
+      "sha256": "0b851583c89df99976bb01a8b16a005a09763c8374d14509a30f535fd2f91043"
+    }
+  }
+]
